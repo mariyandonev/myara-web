@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 650" fill="none">
+  <rect width="300" height="650" fill="#070F1F"/>
+  <text x="20" y="34" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#F8FAFC">9:41</text>
+
+  <text x="20" y="80" font-family="Inter, sans-serif" font-size="13" fill="#94A3B8">Subscriptions</text>
+  <text x="20" y="105" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">€84.40 / month</text>
+
+  <!-- Renewal warning -->
+  <g transform="translate(20 125)">
+    <rect width="260" height="56" rx="12" fill="rgba(251,191,36,0.10)" stroke="rgba(251,191,36,0.30)"/>
+    <text x="16" y="26" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#FBBF24">RENEWS TOMORROW</text>
+    <text x="16" y="44" font-family="Inter, sans-serif" font-size="13" fill="#F8FAFC">Spotify Family · €17.99</text>
+  </g>
+
+  <text x="20" y="215" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#94A3B8">9 active subscriptions</text>
+
+  <!-- Subs list -->
+  <g transform="translate(20 230)">
+    <rect width="260" height="60" rx="12" fill="#101A30" stroke="#1E2A44"/>
+    <circle cx="28" cy="30" r="14" fill="#1ED760"/>
+    <text x="22" y="35" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#000">S</text>
+    <text x="56" y="28" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#F8FAFC">Spotify</text>
+    <text x="56" y="44" font-family="Inter, sans-serif" font-size="11" fill="#94A3B8">Monthly · Dec 2</text>
+    <text x="244" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" fill="#F8FAFC">€17.99</text>
+  </g>
+
+  <g transform="translate(20 302)">
+    <rect width="260" height="60" rx="12" fill="#101A30" stroke="#1E2A44"/>
+    <circle cx="28" cy="30" r="14" fill="#E50914"/>
+    <text x="22" y="35" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#fff">N</text>
+    <text x="56" y="28" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#F8FAFC">Netflix</text>
+    <text x="56" y="44" font-family="Inter, sans-serif" font-size="11" fill="#94A3B8">Monthly · Dec 14</text>
+    <text x="244" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" fill="#F8FAFC">€15.99</text>
+  </g>
+
+  <g transform="translate(20 374)">
+    <rect width="260" height="60" rx="12" fill="#101A30" stroke="#1E2A44"/>
+    <circle cx="28" cy="30" r="14" fill="#000"/>
+    <text x="22" y="35" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#fff">iC</text>
+    <text x="56" y="28" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#F8FAFC">iCloud+</text>
+    <text x="56" y="44" font-family="Inter, sans-serif" font-size="11" fill="#94A3B8">Monthly · Dec 8</text>
+    <text x="244" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" fill="#F8FAFC">€9.99</text>
+  </g>
+
+  <g transform="translate(20 446)">
+    <rect width="260" height="60" rx="12" fill="#101A30" stroke="#1E2A44"/>
+    <circle cx="28" cy="30" r="14" fill="#5865F2"/>
+    <text x="22" y="35" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#fff">D</text>
+    <text x="56" y="28" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#F8FAFC">Discord Nitro</text>
+    <text x="56" y="44" font-family="Inter, sans-serif" font-size="11" fill="#94A3B8">Yearly · Aug 2026</text>
+    <text x="244" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" fill="#F8FAFC">€99.99</text>
+  </g>
+
+  <g transform="translate(20 518)">
+    <rect width="260" height="60" rx="12" fill="#101A30" stroke="#1E2A44"/>
+    <circle cx="28" cy="30" r="14" fill="#F5A623"/>
+    <text x="22" y="35" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#000">M</text>
+    <text x="56" y="28" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#F8FAFC">Myara Premium</text>
+    <text x="56" y="44" font-family="Inter, sans-serif" font-size="11" fill="#94A3B8">Yearly · Jun 2026</text>
+    <text x="244" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" fill="#F8FAFC">€29.99</text>
+  </g>
+
+  <rect y="600" width="300" height="50" fill="#0B1428"/>
+  <text x="40" y="638" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#64748B">Home</text>
+  <text x="100" y="638" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#64748B">Analytics</text>
+  <text x="160" y="638" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#64748B">Goals</text>
+  <text x="220" y="638" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#F5A623">Subs</text>
+  <text x="280" y="638" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#64748B">More</text>
+</svg>
