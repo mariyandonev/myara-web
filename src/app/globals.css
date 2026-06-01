@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #070F1F;
+  --color-bg-alt: #0B1428;
+  --color-bg-card: #101A30;
+  --color-border: #1E2A44;
+
+  --color-accent: #F5A623;
+  --color-accent-hover: #FFB938;
+  --color-accent-text: #070F1F;
+
+  --color-text-primary: #F8FAFC;
+  --color-text-muted: #94A3B8;
+  --color-text-subtle: #64748B;
+
+  --color-success: #34D399;
+  --color-error: #F87171;
+  --color-warning: #FBBF24;
+  --color-info: #60A5FA;
+
+  --radius-button: 12px;
+  --radius-card: 16px;
+  --radius-phone: 40px;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* JetBrains Mono is for numbers — apply via the `.font-mono` utility plus `tabular-nums`. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
