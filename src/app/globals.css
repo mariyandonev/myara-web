@@ -40,3 +40,88 @@ body {
 .tabular {
   font-variant-numeric: tabular-nums;
 }
+
+/* Prose styles for privacy / terms markdown. Kept here (instead of @tailwindcss/typography)
+   because the two legal pages are the only consumers and the styling is minimal. */
+.markdown {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+.markdown h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--color-text-primary);
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+.markdown h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+.markdown h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+.markdown p {
+  margin-bottom: 1rem;
+}
+.markdown a {
+  color: var(--color-accent);
+  text-decoration-line: underline;
+  text-underline-offset: 2px;
+}
+.markdown a:hover {
+  color: var(--color-accent-hover);
+}
+.markdown ul,
+.markdown ol {
+  margin: 1rem 0 1rem 1.5rem;
+}
+.markdown ul {
+  list-style: disc;
+}
+.markdown ol {
+  list-style: decimal;
+}
+.markdown li {
+  margin-bottom: 0.5rem;
+}
+.markdown hr {
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin: 2.5rem 0;
+}
+.markdown strong {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+.markdown code {
+  font-family: var(--font-mono);
+  background: var(--color-bg-card);
+  padding: 0.125rem 0.375rem;
+  border-radius: 6px;
+  font-size: 0.875em;
+}
+.markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+.markdown th,
+.markdown td {
+  border: 1px solid var(--color-border);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+.markdown th {
+  background: var(--color-bg-card);
+  color: var(--color-text-primary);
+}

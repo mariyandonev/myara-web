@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { storeLinks } from "@/lib/storeLinks";
+import { trackStoreClick } from "@/lib/analytics";
 
 type OS = "ios" | "android" | "other";
 type Size = "md" | "lg";
@@ -38,6 +39,7 @@ export function StoreBadges({ size = "lg", source = "unknown", className = "" }:
       rel="noopener"
       data-store="ios"
       data-source={source}
+      onClick={() => trackStoreClick({ store: "ios", source })}
       className="inline-block transition-transform hover:scale-[1.03] active:scale-[0.98]"
       aria-label="Download on the App Store"
     >
@@ -59,6 +61,7 @@ export function StoreBadges({ size = "lg", source = "unknown", className = "" }:
       rel="noopener"
       data-store="android"
       data-source={source}
+      onClick={() => trackStoreClick({ store: "android", source })}
       className="inline-block transition-transform hover:scale-[1.03] active:scale-[0.98]"
       aria-label="Get it on Google Play"
     >

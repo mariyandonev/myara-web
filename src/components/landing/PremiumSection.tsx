@@ -1,4 +1,5 @@
 import { Container } from "@/components/ui/Container";
+import { TrackedAnchor } from "@/components/ui/TrackedAnchor";
 import { storeLinks } from "@/lib/storeLinks";
 
 const features = [
@@ -32,15 +33,16 @@ export function PremiumSection() {
               Unlock the features that turn Myara from a tracker into a quiet co-pilot.
             </p>
             <div className="mt-8">
-              <a
+              <TrackedAnchor
                 href={storeLinks.premiumDeepLink}
                 target="_blank"
                 rel="noopener"
                 data-source="premium"
+                track={{ store: "premium", source: "premium" }}
                 className="inline-flex items-center gap-2 rounded-[12px] bg-accent px-6 py-3 text-base font-semibold text-accent-text transition-colors hover:bg-accent-hover"
               >
                 See premium <span aria-hidden>→</span>
-              </a>
+              </TrackedAnchor>
             </div>
             <p className="mt-3 text-xs text-text-subtle">
               Opens the App Store. Pricing varies by region.

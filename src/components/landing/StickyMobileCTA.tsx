@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { storeLinks } from "@/lib/storeLinks";
+import { trackStoreClick } from "@/lib/analytics";
 
 type OS = "ios" | "android" | "other";
 
@@ -56,6 +57,9 @@ export function StickyMobileCTA() {
         rel="noopener"
         data-store={os === "android" ? "android" : "ios"}
         data-source="sticky-mobile"
+        onClick={() =>
+          trackStoreClick({ store: os === "android" ? "android" : "ios", source: "sticky-mobile" })
+        }
         className="shrink-0"
         aria-label={badgeAlt}
       >

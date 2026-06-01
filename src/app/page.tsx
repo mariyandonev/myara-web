@@ -1,3 +1,4 @@
+import { SoftwareApplicationSchema } from "@/components/SoftwareApplicationSchema";
 import { Header } from "@/components/landing/Header";
 import { Hero } from "@/components/landing/Hero";
 import { Benefits } from "@/components/landing/Benefits";
@@ -24,6 +25,7 @@ export default function HomePage() {
       </main>
       <Footer />
       <StickyMobileCTA />
+      <SoftwareApplicationSchema />
     </>
   );
 }
